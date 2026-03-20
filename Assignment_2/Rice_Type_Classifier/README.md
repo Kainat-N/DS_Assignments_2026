@@ -8,7 +8,7 @@ Submit complete report, working code and readme file.
 Rice Image Dataset - Kaggle: [Rice Image Dataset](https://www.kaggle.com/datasets/muratkokludataset/rice-image-dataset) <br>
 Total Images = 75K <br>
 Rice Images per Class = 15K <br>
-Image Size: <br>
+Image Size: 250 x 250<br>
 Training Set: <br>
 Testing Set: <br>
 Rice Classes:
@@ -21,6 +21,9 @@ Rice Classes:
 --> Add an image of a sample from each class here.
 
 ### Preprocessing
+1. Image Resize: 64 x 64
+2. Normalization
+3. One-hot encoding of Labels
 
 ### Model
 The assignment asked to use an Artificial Neural Network. 
