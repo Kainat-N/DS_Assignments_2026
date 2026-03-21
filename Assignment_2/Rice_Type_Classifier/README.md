@@ -9,8 +9,8 @@ Rice Image Dataset - Kaggle: [Rice Image Dataset](https://www.kaggle.com/dataset
 Total Images = 75K <br>
 Rice Images per Class = 15K <br>
 Image Size: 250 x 250<br>
-Training Set: <br>
-Testing Set: <br>
+Training Set: 0.8<br>
+Testing Set: 0.2<br>
 Rice Classes:
 1. Arborio
 2. Basmati
@@ -28,30 +28,17 @@ Rice Classes:
 The assignment asked to use an Artificial Neural Network. 
 ### ANN Details: 
 1. Input Layer
-2. Output Layer
+2. 3 hidden layers (activation = relu)
+3. Output Layer (activation = softmax)
 
-Training Epochs: 50 <br>
-Image of training curve<br>
+Training Epochs: 20 <br>
 
 ### Evaluation Metrics: 
-1. Accuracy
-2. Precision
-3. Recall
-4. F1-Score
-5. Confusion Matrix
+1. Accuracy: 0.987
 
 
 
 ---  
-
-### Comparison with Convolutional Neural Network (CNN)
-Since this is an image classification problem, I wanted to test if a CNN would give more accurate results. 
-
-Model Details: <br> 
-
-Trainig Curve <br> 
-
-Evaluations Metrics: 
 
 
 
