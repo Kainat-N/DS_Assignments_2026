@@ -36,6 +36,8 @@ Training Epochs: 20 <br>
 
 ### Evaluation Metrics: 
 1. Accuracy: 0.987
+2. Confusion Matrix:<br>
+![Confusion Matrix](rice_confmat.png)
 
 
 
