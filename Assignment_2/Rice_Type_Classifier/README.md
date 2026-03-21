@@ -32,7 +32,7 @@ The assignment asked to use an Artificial Neural Network.
 3. Output Layer (activation = softmax)
 
 Training Epochs: 20 <br>
-!Training - Validation Accuracy Curve](images/rice_id_training_acc.png)
+![Training - Validation Accuracy Curve](images/rice_id_training_acc.png)
 
 ### Evaluation Metrics: 
 1. Accuracy: 0.987
