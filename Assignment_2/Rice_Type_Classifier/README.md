@@ -18,10 +18,9 @@ Rice Classes:
 4. Ipsala
 5. Karacadag
 
---> Add an image of a sample from each class here.
 
 ### Preprocessing
-1. Image Resize: 64 x 64
+1. Image Resize: 28 x 28 (any bigger would make my kernels crash on both Kaggle and Colab due to memory limitations)
 2. Normalization
 3. One-hot encoding of Labels
 
@@ -31,7 +30,7 @@ The assignment asked to use an Artificial Neural Network.
 1. Input Layer
 2. Output Layer
 
-Training Epochs: <br>
+Training Epochs: 50 <br>
 Image of training curve<br>
 
 ### Evaluation Metrics: 
